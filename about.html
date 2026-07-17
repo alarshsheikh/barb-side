@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Website</title>
+  <!-- Bootstrap cdn -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <header id="Header " >
+  <!-- Top Bar -->
+  <div style="background-color: #072F25;"
+       class="row text-light justify-content-around align-items-center px-3 py-2 d-none d-sm-flex" data-aos="flip-down" data-aos-duration="1000">
+    
+    <div class="col-xl-4 col-lg-4 d-none d-xl-block text-center">
+      <span><i class="fa-solid fa-location-dot text-warning"></i> 8502 Preston Rd. Inglewood, Maine 98380</span>
+    </div>
+
+    <div class="col-xl-2 col-lg-4 col-md-6 d-none d-md-block text-center">
+      <span><i class="fa-solid fa-envelope text-warning"></i> info@barab.com</span>
+    </div>
+
+    <div class="col-xl-3 col-lg-4 col-md-6 text-center">
+      <span><i class="fa-solid fa-clock text-warning"></i> Opening Hour: Mon–Sat, 9am–5pm</span>
+    </div>
+
+    <div class="col-xl-3 col-lg-4 d-none d-lg-block text-center">
+      <span>
+        <i class="fa-brands fa-facebook mx-1"></i>
+        <i class="fa-brands fa-twitter mx-1"></i>
+        <i class="fa-brands fa-linkedin mx-1"></i>
+        <i class="fa-brands fa-whatsapp mx-1"></i>
+      </span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-aos="flip-up" data-aos-duration="1000">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-4" href="#">
+        <img src="img/logo.svg" class="img-fluid" alt="">
+      </a>
+
+      <div class="d-none d-sm-block d-lg-none ms-auto">
+        <i class="fa-solid fa-cart-shopping fs-3"></i>
+      </div>
+
+      <button class="navbar-toggler me-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark fw-bold" href="#" data-bs-toggle="dropdown">Home</a>
+            <ul class="dropdown-menu bg-light">
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> FAST FOOD RESTAURANT</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> PIZZA RESTAURANT</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> FINE DINING</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> BURGER JOINT</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link text-dark fw-bold" href="about.html">ABOUT</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark fw-bold" href="#" data-bs-toggle="dropdown">MENU</a>
+            <ul class="dropdown-menu bg-light">
+              <li><a class="dropdown-item" href="menudrid.html"><i class="fa-solid fa-utensils text-danger"></i> MENU GRID</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> MENU LIST</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark fw-bold" href="#" data-bs-toggle="dropdown">PAGES</a>
+            <ul class="dropdown-menu bg-light">
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> SHOP</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> RESERVATION</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> OUR CHEF</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> GALLERY</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark fw-bold" href="#" data-bs-toggle="dropdown">BLOG</a>
+            <ul class="dropdown-menu bg-light">
+              <li><a class="dropdown-item" href="blog.html"><i class="fa-solid fa-utensils text-danger"></i> BLOG</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-utensils text-danger"></i> MENU LIST</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link text-dark fw-bold" href="contact.html">CONTACT</a></li>
+        </ul>
+
+        <div class="d-none d-md-flex justify-content-center align-items-center flex-column flex-lg-row gap-3 mt-3 mt-lg-0">
+          <div>
+            <i class="fa-solid fa-magnifying-glass fs-4 me-3"></i>
+            <i class="fa-solid fa-cart-shopping fs-4"></i>
+          </div>
+          <button class="btn btn-danger text-light fw-bold border-0 px-4">RESERVE A TABLE</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+  <section>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="bgi">
+          <div class="about-content position-relative top-50">
+            <h1>About</h1>
+            <div class="">
+              <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-start">
+                <li class="nav-item d-flex  align-items-center">
+                  <a class="nav-link text-danger fw-medium fs-5" href="index.html">Home&nbsp;/</a><span
+                    class="fs-5 fw-medium">&nbsp;About</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="container-fluid my-5 py-3">
+      <div class="row justify-content-evenly  d-flex ">
+        <i class="fa-solid fa-ticket  fs-1 d-none d-lg-block"></i>
+
+        <div class="col-md-3">
+          <h3>Discount Voucher</h3>
+          <p>Competently orchestrate integrated schema for quickly create optimal.</p>
+
+        </div>
+        <i class="fa-solid fa-ellipsis-vertical fs-1 d-none d-lg-block"></i>
+        <i class="fa-solid fa-pizza-slice fs-1 text-danger d-none d-lg-block"></i>
+
+        <div class="col-md-3">
+          <h3>Fresh Healthy Foods</h3>
+          <p class="text-secondary">Competently orchestrate integrated schema for quickly create optimal.
+
+          </p>
+        </div>
+        <i class="fa-solid fa-ellipsis-vertical fs-1 d-none d-lg-block"></i>
+        <i class="fa-solid fa-bell-concierge fs-1 text-warning d-none d-lg-block"></i>
+        <div class="col-md-3">
+          <h3>Discount Voucher</h3>
+          <p class="text-secondary">Competently orchestrate integrated schema for quickly create optimal.
+
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="img/fullpizza.png" class="img-fluid" data-aos="fade-right" alt="">
+        </div>
+        <div class="col-md-6">
+          <h1 class="fs-3 pt-5 pt-5 text-warning de" data-aos="zoom-in-up">About our restaurant</h1>
+          <h2 class="fw-bold fs-1" data-aos="zoom-in-down">WE INVITE YOU TO VISIT OUR FAST FOOD <span
+              class="text-danger">RESTURENT</span></h2>
+          <P class="text-secondary" data-aos="fade-left">At the heart of our kitchen are bold flavors,
+            high-quality
+            ingredients, and a
+            commitment to consistency. From juicy burgers, crispy fries, and cheesy pizzas to spicy wraps
+            and refreshing
+            drinks, every item on our menu is made to order and packed with taste.</P>
+          <h2 class="fw-bold" data-aos="fade-right">Parvez Hossain Imon</h2>
+          <h5 class="text-secondary" data-aos="flip-up">Restaurant owner</h5>
+          <button class="btn  btn-outline-light bg-danger border border-none ">RESERVE A TABLE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section class="container-fluid py-5 bg-white">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-12">
+        <div class="bg-success text-light rounded-4 p-5 position-relative overflow-hidden"
+          style="transform: skewY(-2deg);">
+          <div class="row align-items-center" style="transform: skewY(2deg);">
+            <!-- Left text section -->
+            <div class="col-lg-5 text-start">
+              <p class="text-warning fw-bold mb-1">WORK PROCESS</p>
+              <h2 class="fw-bold mb-3">HOW WE WORK PROCESS IN<br>OUR RESTAURANT!</h2>
+              <p>Here's a simple and clear 3-step work process for a restaurant, ideal for a website section or brochure
+                to show how your service flows — especially for dine-in or fast-casual restaurants.</p>
+            </div>
+
+            <!-- Right cards section -->
+            <div class="col-lg-7">
+              <div class="bg-white rounded-4 p-4 shadow-sm">
+                <div class="row text-center gy-4">
+                  <!-- Step 1 -->
+                  <div class="col-md-4 ">
+                    <h4 class="text-danger fw-bold">01</h4>
+                    <img src="img/s1.png" class="img-fluid mb-3" alt="Order" style="max-width:100px;">
+                    <h5 class="fw-bold text-dark">Place your Favorites Order </h5>
+                    <p class="small text-dark">Browse our menu filled with delicious dishes, from signature specials to
+                      classic foods.</p>
+                  </div>
+
+                  <!-- Step 2 -->
+                  <div class="col-md-4">
+                    <h4 class="text-warning fw-bold">02</h4>
+                    <img src="img/ptb.png" class="img-fluid mb-3" alt="Prepare" style="max-width:100px;">
+                    <h5 class="fw-bold text-dark">Freshly Prepared with Care</h5>
+                    <p class="small text-dark">Our chefs get to work, preparing your meal with fresh, high-quality
+                      ingredients.</p>
+                  </div>
+
+                  <!-- Step 3 -->
+                  <div class="col-md-4">
+                    <h4 class="text-success fw-bold">03</h4>
+                    <img src="img/egg.png" class="img-fluid mb-3" alt="Enjoy" style="max-width:100px;">
+                    <h5 class="fw-bold text-dark">Enjoy & Savor Every Bite</h5>
+                    <p class="small text-dark">Relax and enjoy your food in our cozy restaurant, or take it to-go. Great
+                      taste, great service.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="py-5 text-center bg-light">
+    <div class="container-fluid">
+      <p class="text-uppercase text-warning fw-semibold mb-1 fs-1">Our Chefs</p>
+      <h2 class="fw-bold mb-5 fs-1">Meet Our <span class="text-danger">Expert Chef</span></h2>
+      <img src="img/title-shape.png" class="pb-5 mt-5 img-fluid" alt="">
+
+      <div class="row justify-content-center gy-4">
+        <div class="col-md-3 col-sm-6" data-aos="fade-right">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 1">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Alisa Hortich</h5>
+              <p class="text-muted mb-0">Pastry Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 mt-5 pt-5" data-aos="fade-right">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt2.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 2">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Michel Clark</h5>
+              <p class="text-muted mb-0">Master Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 mt-5 pt-5" data-aos="fade-left">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt3.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 3">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Esa Elizabed</h5>
+              <p class="text-muted mb-0">Senior Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6" data-aos="fade-left">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm   tc">
+            <img src="img/mt4.png" class="rounded-top img-fluid w-100 h-100 " alt="Chef 4">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">William Latham</h5>
+              <p class="text-muted mb-0">Food Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="py-5 text-center bg-light">
+      <div class="row justify-content-center gy-4">
+        <div class="col-md-3 col-sm-6" data-aos="fade-right">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 1">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Alisa Hortich</h5>
+              <p class="text-muted mb-0">Pastry Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 mt-5 pt-5" data-aos="fade-right">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt2.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 2">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Michel Clark</h5>
+              <p class="text-muted mb-0">Master Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6 mt-5 pt-5" data-aos="fade-left">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm  tc">
+            <img src="img/mt3.png" class="card-img-top rounded-top img-fluid w-100 h-100 " alt="Chef 3">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">Esa Elizabed</h5>
+              <p class="text-muted mb-0">Senior Chef</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6" data-aos="fade-left">
+          <div class="border-1 rounded-5 rounded-circle align-items-center rounded-bottom-0 p-5 shadow-sm   tc">
+            <img src="img/mt4.png" class="rounded-top img-fluid w-100 h-100 " alt="Chef 4">
+            <div class="card-body">
+              <h5 class="fw-bold mb-1">William Latham</h5>
+              <p class="text-muted mb-0">Food Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+<section class="py-5">
+  <div class="container-fluid px-md-5">
+    <div class="row text-center text-md-start align-items-center position-relative">
+      
+      <!-- Top heading -->
+      <h6 class="text-dark position-absolute text-center w-100" style="top: 20px; font-size: 1.5vw;">
+        We Believe there is always room for burgers regardless of the day!
+      </h6>
+
+      <!-- Left column -->
+      <div class="col-12 col-md-4 mt-5 pt-5">
+        <h4 class="text-danger fw-bold text-uppercase" style="font-size: 2vw;">Why Choose Us</h4>
+        <img src="img/bl.png" class="img-fluid my-3" alt="">
+        <h1 class="mt-4 fw-bold" style="font-size: 2.5vw;">Culinary Excellence</h1>
+        <p class="text-secondary fs-6">
+          Indulge in a feast of flavors crafted by our skilled chefs, using premium, locally sourced ingredients. 
+          TNC Catering ensures a culinary experience that delights and impresses.
+        </p>
+      </div>
+
+      <!-- Center column with burger -->
+      <div class="col-12 col-md-4 position-relative mt-5 pt-5 d-flex justify-content-center align-items-end" style="height: 450px; overflow: hidden;">
+        <div class="tc position-absolute bottom-0 start-50 translate-middle-x rounded-circle" 
+             style="height: 55%; width: 85%; ">
+        </div>
+        <img src="img/wy-choose-img-1 (1).png" class="position-absolute bottom-0 img-fluid" 
+             style="width: 70%; transform: translateY(-25%);" alt="">
+      </div>
+
+      <!-- Right column -->
+      <div class="col-12 col-md-4 mt-5 pt-5">
+        <h1 class="fw-bold" style="font-size: 2.3vw;">Flawless Execution</h1>
+        <p class="text-secondary fs-6">
+          Our professional team is dedicated to providing impeccable service, ensuring your event runs smoothly 
+          from start to finish. We handle every detail, so you can relax and enjoy your special day.
+        </p>
+        <h1 class="fw-bold" style="font-size: 2.3vw;">Technology Integration</h1>
+        <p class="text-secondary fs-6">
+          We bring a team of experienced AI specialists, data scientists, and industry experts committed to pushing.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="container-fluid py-5">
+  <div class="row g-4">
+
+    <!-- Left Offer Card -->
+    <div class="col-md-6 position-relative" data-aos="fade-up" data-aos-duration="1000">
+      <div class="card border-0 rounded-4 text-center text-white" 
+           style="background: url('') center/cover no-repeat; background-color: #b20000;">
+        <div class="row g-0 align-items-center justify-content-center">
+
+          <!-- Left Image (Text + Button) -->
+          <div class="col-md-6 p-3 text-center order-2 order-md-1" data-aos="zoom-in" data-aos-delay="200">
+            <img src="img/ptt.png" alt="Cheese Pizza Text" class="img-fluid mb-3">
+            <button class="btn btn-danger fw-bold px-4 py-2 mb-3 mb-md-0">ORDER NOW</button>
+          </div>
+
+          <!-- Right Pizza Image -->
+          <div class="col-md-6 order-1 order-md-2" data-aos="fade-left" data-aos-delay="300">
+            <img src="img/cp.png" class="img-fluid rounded-end-4" alt="Pizza">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Outside Small Image -->
+      <div class="position-absolute start-0 bottom-75 top-50   end-0 translate-middle-y d-none d-md-block" data-aos="fade-up" data-aos-delay="400">
+        <img src="img/3.png" class="mb-5 pb-5" alt="Extra" width="80">
+      </div>
+    </div>
+
+    <!-- Right Offer Card -->
+    <div class="col-md-6 position-relative" data-aos="fade-up" data-aos-duration="1000">
+      <div class="card border-0 rounded-4 text-center text-white" 
+           style="background: url('img/cta-bg-2-2.png') center/cover no-repeat; background-color: #2b2b10;">
+        <div class="row g-0 align-items-center justify-content-center">
+
+          <!-- Left Image (Text + Button) -->
+          <div class="col-md-6 p-3 text-center order-2 order-md-1" data-aos="zoom-in" data-aos-delay="200">
+            <img src="img/ptt.png" alt="Cheese Pizza Text" class="img-fluid mb-3">
+            <button class="btn btn-danger fw-bold px-4 py-2 mb-3 mb-md-0">ORDER NOW</button>
+          </div>
+
+          <!-- Right Pizza Image -->
+          <div class="col-md-6 order-1 order-md-2" data-aos="fade-left" data-aos-delay="300">
+            <img src="img/cp.png" class="img-fluid rounded-end-4" alt="Pizza">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Outside Small Image -->
+      <div class="position-absolute bottom-0 end-0 translate-middle-y d-none d-md-block" data-aos="fade-up" data-aos-delay="400">
+        <img src="img/fullpizza.png" class="position-absolute top-0 end-0 mt-3" alt="Extra" width="110">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+  <section class="container-fluid py-5 position-relative">
+    <!-- Decorative Images -->
+    <img src="img/to.jpg" class="position-absolute top-0 start-0 img-fluid" style="width:120px; z-index:1;"
+      alt="left-top">
+    <img src="img/cw.png" class="position-absolute bottom-0 start-0 img-fluid" style="width:150px; z-index:1;"
+      alt="bottom-left">
+    <img src="img/tp.jpg" class="position-absolute bottom-0 end-0 img-fluid" style="width:150px; z-index:1;"
+      alt="right-bottom">
+
+    <!-- Section Heading -->
+    <div class="container text-center position-relative" style="z-index:2;">
+      <h6 class="text-muted text-uppercase mb-2">Testimonials</h6>
+      <h2 class="fw-bold mb-4">Our Customers <span class="text-danger">Feedback</span></h2>
+      <img src="img/YE.png" class="img-fluid mb-5" alt="divider">
+
+      <div class="row justify-content-center g-5">
+        <!-- First Card -->
+        <div class="col-md-5 position-relative" data-aos="fade-right">
+          <div class="p-4 pt-5  rounded-5 position-relative shadow-sm" style="background-color:#F7F2E2">
+            <!-- Quote icon -->
+            <i class="fa-solid fa-quote-left text-danger fs-2 position-absolute" style="top:10px; left:40px;"></i>
+
+            <p class="mt-4">"Every pizza starts with our hand-tossed dough, made fresh daily and topped with our
+              signature sauce crafted from ripe tomatoes and secret herbs."</p>
+
+            <!-- Green bottom label -->
+            <div class="bg-success text-light rounded-pill d-inline-block px-4 py-2 mt-3">
+              <h6 class="fw-bold mb-0">Victoria Wotton</h6>
+              <small>Fermentum Odio Co.</small><br>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star-half-stroke text-warning"></i>
+            </div>
+
+            <!-- Overlapping Customer Image -->
+            <img src="img/gc.png" alt="customer"
+              class="position-absolute start-50 translate-middle-x rounded-circle border border-3 border-white shadow"
+              style="top:-60px; width:120px; height:120px; object-fit:cover;">
+          </div>
+        </div>
+
+        <!-- Second Card -->
+        <div class="col-md-5 position-relative" data-aos="fade-left">
+          <div class="p-4 pt-5  rounded-5 position-relative shadow-sm" style="background-color:#F7F2E2">
+            <i class="fa-solid fa-quote-left text-danger fs-2 position-absolute" style="top:10px; left:40px;"></i>
+
+            <p class="mt-4">"Freshly tossed dough forms the base of every pizza, made with a homemade sauce from juicy
+              tomatoes and our special herb recipe."</p>
+
+            <div class="bg-success text-light rounded-pill d-inline-block px-4 py-2 mt-3">
+              <h6 class="fw-bold mb-0">Emma Mia</h6>
+              <small>Elit Odio Co.</small><br>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+              <i class="fa-solid fa-star text-warning"></i>
+            </div>
+
+            <img src="img/yb.png" alt="customer"
+              class="position-absolute start-50 translate-middle-x rounded-circle border border-3 border-white shadow"
+              style="top:-60px; width:120px; height:120px; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<section class="py-5 position-relative overflow-hidden">
+
+        <div class="position-absolute bottom-0 end-0 mt-5 me-5 d-none d-md-block" data-aos="fade-left" data-aos-delay="300">
+        <img src="img/3491.jpg" alt="Leaf Right" class="img-fluid " style="max-width:100px;">
+      </div>
+  
+      <!-- Container -->
+      <div class="container-fluid">
+        <div class="row justify-content-center align-items-center g-4">
+          
+          <!-- Left Side Image -->
+          <div class="col-lg-6 col-md-12 text-center" data-aos="zoom-in-right">
+            <img src="img/hottle.jpg" alt="Restaurant" class="img-fluid rounded-4 shadow w-100">
+          </div>
+  
+          <!-- Right Side Booking Form -->
+          <div class="col-lg-6 col-md-12" data-aos="zoom-in-left">
+            <div class="p-4 border rounded-4 shadow-sm bg-white">
+              <p class="text-success fw-bold small mb-1">RESERVATION TABLE</p>
+              <h3 class="fw-bold mb-4">BOOK A <span class="text-danger">TABLE</span></h3>
+  
+              <form>
+                <div class="mb-3 input-group">
+                  <span class="input-group-text bg-white border-end-0"><i class="bi bi-person"></i></span>
+                  <input type="text" class="form-control border-start-0" placeholder="Your name">
+                </div>
+  
+                <div class="mb-3 input-group">
+                  <span class="input-group-text bg-white border-end-0"><i class="bi bi-envelope"></i></span>
+                  <input type="email" class="form-control border-start-0" placeholder="Your Email">
+                </div>
+  
+                <div class="mb-3 input-group">
+                  <span class="input-group-text bg-white border-end-0"><i class="bi bi-people"></i></span>
+                  <select class="form-select border-start-0">
+                    <option>Select Person</option>
+                    <option>1 Person</option>
+                    <option>2 Persons</option>
+                    <option>3 Persons</option>
+                    <option>4 Persons</option>
+                  </select>
+                </div>
+  
+                <div class="mb-3 input-group">
+                  <span class="input-group-text bg-white border-end-0"><i class="bi bi-calendar-event"></i></span>
+                  <input type="text" class="form-control border-start-0" placeholder="mm/dd/yyyy">
+                </div>
+  
+                <div class="mb-4 input-group">
+                  <span class="input-group-text bg-white border-end-0"><i class="bi bi-clock"></i></span>
+                  <select class="form-select border-start-0">
+                    <option>Select time</option>
+                    <option>10:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>02:00 PM</option>
+                    <option>07:00 PM</option>
+                  </select>
+                </div>
+  
+                <div class="text-center">
+                  <button type="submit" class="btn btn-danger px-4 rounded-pill">Book Now</button>
+                </div>
+  
+                <p class="text-center text-success small mt-3 mb-0">
+                  *Powered by Open Table
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+  <section class="mt-5" data-aos="flip-up" data-aos-duration="1000">
+        <div class="container-fluid">
+            <!-- Top Footer -->
+            <div class="row justify-content-evenly text-light text-center bgg py-5" data-aos="flip-down" data-aos-duration="1000">
+                <h1 class="text-secondary fs-1 mb-5">Let's Talk With Us</h1>
+
+                <!-- Contact Info -->
+                <div
+                    class="col-md-3  bg-success rounded-3 border border-warning    my-1
+                     "  data-aos="flip-down" data-aos-duration="1000">
+                    <h4 class="fw-bold mb-3">Contact Info</h4>
+                    <img src="img/YE.png" class="w-50 mb-3" alt="">
+                    <p class="mb-1">Phone: +256 3698 54789<br>+16354786985</p>
+                    <p class="mb-0">Email: info@barab.com</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div
+                    class="col-md-3  bg-success rounded-3 border border-warning   my-1
+                    "  data-aos="flip-down" data-aos-duration="1000">
+                    <h4 class="fw-bold ">Quick Links</h4>
+                    <img src="img/YE.png" class="w-50 mb-3" alt="">
+                    <p class="mb-1">About Us • Our Service • Latest Blog</p>
+                    <p class="mb-0">Our Shop • Contact Us • Reservation</p>
+                </div>
+
+                <!-- Download -->
+                <div class="col-md-3  bg-success rounded-3 border border-warning    my-1
+                "  data-aos="flip-down" data-aos-duration="1000">
+                    <h4 class="fw-bold ">Download</h4>
+                    <img src="img/YE.png" class="w-50 " alt="">
+                    <div class="d-flex flex-column flex-md-row justify-content-center gap-2">
+                        <a href="https://play.google.com/store/games?hl=en" class="btn btn-outline-light mt-3 ">App Store</a>
+                        <a href="https://play.google.com/store/games?hl=en" class="btn btn-outline-light mt-3  ">Google
+                            Play</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="row justify-content-center align-items-center text-center text-light bg-success py-3">
+                <div class="col-lg-3 col-md-5 col-sm-10 mb-3 mb-lg-0">
+                    <h6 class="mb-0">© 2025 Barab. All Rights Reserved.</h6>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-10 mb-3 mb-lg-0">
+                    <img src="img/logo.svg" class="img-fluid rounded-circle" style="width:100px;" alt="">
+                </div>
+                <div class="col-lg-3 col-md-5 col-sm-10">
+                    <img src="img/a1.png" class="img-fluid" style="max-width:180px;" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+
+    </script>
+  <script>
+    AOS.init({
+      offset: 100, // scroll offset
+      duration: 2000, // default duration
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+html , body{
+    overflow-x: hidden !important;
+}
+.bgg{
+    background-color:#072f25;
+}
+header span{
+white-space: nowrap;
+flex-shrink: 1 !important;
+min-width: 0;
+}
+.dropdown-menu{
+    display: none;
+}
+/* .rounded-circle{
+    background-color:  #FF9924;
+
+} */
+ .btn{
+    background-color: red;
+    color: white;
+ }
+.btn:hover{
+background-color: #121212;
+color: white;
+
+
+}
+.navbar ul li:hover .dropdown-menu {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: rgba(173, 216, 230, 0.326);
+}
+.bg {
+    background-color: #F7F2E2;
+}
+/* .BURGER{
+    font-size: 20vw;
+    opacity: 0.2;
+    overflow-y: hidden;
+    font-family: cursive;
+    font-style: italic;
+    margin-top: 190px;
+    
+} */
+.sir{
+    background-color: #FF9924;
+    border-radius: 100%;
+    border-bottom-left-radius: 0%;
+    border-bottom-right-radius: 0%;
+    overflow-y: hidden;
+}
+.de{
+    font-size: 5vw;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+
+.bg {
+    background-color: #F7F2E2;
+}
+  
+  .subtitle{
+    font-family: "Bangers", system-ui;
+    font-weight: 800;
+    color:#ED3623
+}
+  
+  .title {
+    font-size: 4vw;
+    text-transform: uppercase;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #121212;
+}
+  
+.bg-shape{
+    width: 100%;
+}
+
+.img{
+    max-width: 73%;
+} 
+
+.bg-shape {
+  max-width: 100%;    /* 90% ko hatao */
+}
+
+.BURGER {
+  font-size: 12vw;    /* 20vw bahut bada tha */
+  word-break: break-word;
+}
+.tc{
+  background-color: #E9C590;
+}
+
+.bgi{
+    
+  background-image: url(img/abi.png);
+  background-position: center;
+  background-repeat:no-repeat;
+  background-size: cover;
+  height: 75vh;
+  background-color: #E9C590;
+}
